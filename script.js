@@ -13,7 +13,6 @@ let uniforms;
 const gl = initShader();
 
 setupEvents();
-
 resizeCanvas();
 window.addEventListener('resize', resizeCanvas);
 
